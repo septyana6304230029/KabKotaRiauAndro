@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">KabupatenKotaRiau</string>
+    <string name="kabkota_name">Nama Contoh</string>
+    <string name="detail">Detail contoh</string>
+    <string name="image_card">Gambar kartu kabupaten/kota</string>
+    <string name="share_data">Bagikan Data</string>
+    <string name="image_grid">Gambar Kab/Kota</string>
+    <string name="list_view">List View</string>
+    <string name="grid_view">Grid View</string>
+    <string name="card_view">Card View</string>
+    <string name="image_detail_kab_kota">Gambar detail kabupaten/kota</string>
+    <string name="pusat_pemerintahan">Pusat Pemerintahan</string>
+    <string name="bupati_walikota">Bupati / Wali Kota</string>
+    <string name="luas_wilayah">Luas Wilayah</string>
+    <string name="jumlah_penduduk">Jumlah Penduduk</string>
+    <string name="jumlah_kecamatan">Jumlah Kecamatan</string>
+    <string name="jumlah_kelurahan">Jumlah Kelurahan</string>
+    <string name="jumlah_desa">Jumlah Desa</string>
+    <string name="image_view_peta">Tampilan peta wilayah</string>
+    <string name="tampilkan_peta_wilayah">Tampilkan Peta Wilayah</string>
+</resources>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".DetailKabKotaActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Foto -->
+            <ImageView
+                android:id="@+id/img_item_photo"
+                android:layout_width="wrap_content"
+                android:layout_height="300dp"
+                android:layout_marginTop="20dp"
+                android:scaleType="centerInside"
+                tools:src="@tools:sample/avatars"
+                android:contentDescription="@string/image_detail_kab_kota" />
+
+            <!-- Nama Kabupaten/Kota -->
+            <TextView
+                android:id="@+id/tv_nama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kabkota_name"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp" />
+
+            <!-- Tabel Data -->
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <!-- Pusat Pemerintahan -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/pusat_pemerintahan" />
+
+                    <TextView
+                        android:id="@+id/tvPusatPemerintahan"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Bupati/Walikota -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/bupati_walikota" />
+
+                    <TextView
+                        android:id="@+id/tvBupatiWalikota"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Luas Wilayah -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/luas_wilayah" />
+
+                    <TextView
+                        android:id="@+id/tvLuasWilayah"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Jumlah Penduduk -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/jumlah_penduduk" />
+
+                    <TextView
+                        android:id="@+id/tvJumlahPenduduk"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Jumlah Kecamatan -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/jumlah_kecamatan" />
+
+                    <TextView
+                        android:id="@+id/tvJumlahKecamatan"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Jumlah Kelurahan -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/jumlah_kelurahan" />
+
+                    <TextView
+                        android:id="@+id/tvJumlahKelurahan"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+                <!-- Jumlah Desa -->
+                <TableRow>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.4"
+                        android:text="@string/jumlah_desa" />
+
+                    <TextView
+                        android:id="@+id/tvJumlahDesa"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.6"
+                        android:text="" />
+                </TableRow>
+
+            </TableLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Tombol Bawah -->
+    <Button
+        android:id="@+id/btn_view_peta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tampilkan_peta_wilayah"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
